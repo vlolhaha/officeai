@@ -2,3 +2,4 @@ node_modules/
 sessions/
 workspace/
 *.log
+dist/
