@@ -1,0 +1,75 @@
+{
+  "providers": [
+    {
+      "id": "openai-primary",
+      "label": "OpenAI Primary",
+      "type": "openai",
+      "baseUrl": "https://api.openai.com/v1",
+      "apiKey": "",
+      "apiKeyEnv": "OPENAI_API_KEY",
+      "models": [
+        "gpt-4o",
+        "gpt-4o-mini",
+        "gpt-4.1"
+      ],
+      "defaultModel": "gpt-4o"
+    },
+    {
+      "id": "openai-secondary",
+      "label": "Mock (test)",
+      "type": "openai",
+      "baseUrl": "http://localhost:3210/v1",
+      "apiKey": "mock-key",
+      "apiKeyEnv": "OPENAI_API_KEY_2",
+      "models": [
+        "mock-model"
+      ],
+      "defaultModel": "mock-model"
+    },
+    {
+      "id": "ollama",
+      "label": "Ollama",
+      "type": "openai",
+      "baseUrl": "http://localhost:11434/v1",
+      "apiKey": "ollama",
+      "apiKeyEnv": "",
+      "models": [
+        "qwen2.5-coder:32b",
+        "llama3.1:8b",
+        "mistral"
+      ],
+      "defaultModel": "qwen2.5-coder:32b"
+    },
+    {
+      "id": "claude",
+      "label": "Claude",
+      "type": "claude",
+      "baseUrl": "https://api.anthropic.com",
+      "apiKey": "",
+      "apiKeyEnv": "ANTHROPIC_API_KEY",
+      "models": [
+        "claude-sonnet-4-5",
+        "claude-opus-4-1",
+        "claude-haiku-4-5"
+      ],
+      "defaultModel": "claude-sonnet-4-5"
+    },
+    {
+      "id": "gemini",
+      "label": "Gemini",
+      "type": "gemini",
+      "baseUrl": "https://generativelanguage.googleapis.com",
+      "apiKey": "",
+      "apiKeyEnv": "GEMINI_API_KEY",
+      "models": [
+        "gemini-2.5-pro",
+        "gemini-2.5-flash"
+      ],
+      "defaultModel": "gemini-2.5-flash"
+    }
+  ],
+  "agent": {
+    "maxIterations": 24,
+    "toolTimeoutMs": 45000
+  }
+}

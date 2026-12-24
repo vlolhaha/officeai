@@ -1,0 +1,24 @@
+{
+  "name": "office-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Autonomous office AI agent - builds real docx/pptx/xlsx files with full tool-call autonomy",
+  "scripts": {
+    "dev": "node server/index.js",
+    "dev:ui": "vite",
+    "build": "vite build",
+    "start": "NODE_ENV=production node server/index.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.6.1",
+    "docx": "^9.0.0",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.0",
+    "fast-xml-parser": "^5.12.1",
+    "pptxgenjs": "^3.12.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
